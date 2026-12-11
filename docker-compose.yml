@@ -78,6 +78,7 @@ services:
     restart: unless-stopped
     networks:
       - app-internal
+      - web-edge
     read_only: true
     tmpfs:
       - /var/cache/nginx
@@ -96,3 +97,5 @@ volumes:
 networks:
   app-internal:
     internal: true
+  web-edge:
+    driver: bridge

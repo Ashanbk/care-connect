@@ -1,4 +1,5 @@
 #!/bin/sh
+# PostgreSQL's initdb runner executes this mounted script directly.
 set -eu
 
 psql -v ON_ERROR_STOP=1 \
